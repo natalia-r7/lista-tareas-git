@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Lista de Tareas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="app">
+      <p class="tag">PROGRAMACIÓN WEB</p>
+      <h1>Mi Lista de Tareas</h1>
+      <p class="subtitle">Organiza tus tareas de forma sencilla.</p>
+
+      <form id="taskForm" class="task-form">
+        <input id="taskInput" type="text" placeholder="Escribe una tarea..." autocomplete="off" required>
+        <button type="submit">Agregar</button>
+      </form>
+
+      <div class="task-info">
+        <span id="taskCount">0 tareas</span>
+        <button id="clearCompleted" class="link-button" type="button">Borrar completadas</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+      <p id="emptyMessage" class="empty-message">No tienes tareas todavía. ¡Agrega la primera!</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
